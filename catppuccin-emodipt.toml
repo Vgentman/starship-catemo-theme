@@ -55,13 +55,10 @@ home_symbol = "󱂵 ~"
 truncate_to_repo = false
 
 [directory.substitutions]
-"Documents" = "󰈙 Documents"
-"Downloads" = " Downloads"
-"Music" = "󰝚 Music"
-"Pictures" = " Pictures"
-"Project" = "󰏗 Project"
-"Python" = " Python"
-"Developer" = "󰲋 Developer"
+"Documents" = "󰈙"
+"Downloads" = ""
+"Music" = "󰝚"
+"Pictures" = ""
 ".config" = "󱁿 .config"
 ".local" = "󰉖 .local"
 ".cache" = "󰮢 .cache"
